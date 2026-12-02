@@ -1,0 +1,12 @@
+node_modules
+dist
+dist-ssr
+*.local
+.vite
+*.tsbuildinfo
+
+# Local tool state, not part of the project
+.taste-skill
+.hallmark
+.playwright-cli
+.impeccable

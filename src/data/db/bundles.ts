@@ -1,0 +1,67 @@
+import type { Bundle } from '@/data/schemas'
+
+export const bundles: Bundle[] = [
+  {
+    id: 'weekly-veg',
+    title: 'Weekly veg box',
+    blurb: 'Nine vegetables for a week of cooking for four. Enough for three sabzis and a salad.',
+    tint: 'veg',
+    savePaise: 6200,
+    items: [
+      { productId: 'tomatoes', variantId: 'tomatoes-v2', qty: 1 },
+      { productId: 'onions', variantId: 'onions-v2', qty: 1 },
+      { productId: 'potatoes', variantId: 'potatoes-v2', qty: 1 },
+      { productId: 'spinach', variantId: 'spinach-v2', qty: 1 },
+      { productId: 'coriander', variantId: 'coriander-v1', qty: 2 },
+      { productId: 'green-chillies', variantId: 'green-chillies-v1', qty: 2 },
+      { productId: 'cauliflower', variantId: 'cauliflower-v1', qty: 1 },
+      { productId: 'ginger', variantId: 'ginger-v1', qty: 2 },
+      { productId: 'carrots', variantId: 'carrots-v1', qty: 1 },
+    ],
+  },
+  {
+    id: 'breakfast-starter',
+    title: 'Breakfast starter',
+    blurb: 'Milk, curd, pav, eggs, bananas and tea. A first shop for a new kitchen.',
+    tint: 'bakery',
+    savePaise: 4800,
+    items: [
+      { productId: 'amul-taaza-milk', variantId: 'amul-taaza-milk-v2', qty: 2 },
+      { productId: 'mother-dairy-curd', variantId: 'mother-dairy-curd-v1', qty: 1 },
+      { productId: 'whole-wheat-pav', variantId: 'whole-wheat-pav-v1', qty: 1 },
+      { productId: 'farm-eggs', variantId: 'farm-eggs-v1', qty: 1 },
+      { productId: 'bananas', variantId: 'bananas-v1', qty: 1 },
+      { productId: 'tata-tea-gold', variantId: 'tata-tea-gold-v1', qty: 1 },
+    ],
+  },
+  {
+    id: 'pantry-run',
+    title: 'Pantry run',
+    blurb: 'The heavy shelf, done: atta, rice, dal, oil, sugar and the masala box basics.',
+    tint: 'pantry',
+    savePaise: 9500,
+    items: [
+      { productId: 'aashirvaad-atta', variantId: 'aashirvaad-atta-v2', qty: 1 },
+      { productId: 'sona-masoori-rice', variantId: 'sona-masoori-rice-v2', qty: 1 },
+      { productId: 'toor-dal', variantId: 'toor-dal-v2', qty: 1 },
+      { productId: 'fortune-sunflower-oil', variantId: 'fortune-sunflower-oil-v1', qty: 1 },
+      { productId: 'sugar', variantId: 'sugar-v1', qty: 1 },
+      { productId: 'turmeric-powder', variantId: 'turmeric-powder-v1', qty: 1 },
+      { productId: 'cumin-seeds', variantId: 'cumin-seeds-v1', qty: 1 },
+    ],
+  },
+  {
+    id: 'chai-time',
+    title: 'Chai-time box',
+    blurb: 'For the four o’clock table: sev, biscuits, makhana, chai and filter coffee.',
+    tint: 'spice',
+    savePaise: 3000,
+    items: [
+      { productId: 'tata-tea-gold', variantId: 'tata-tea-gold-v1', qty: 1 },
+      { productId: 'haldirams-bhujia', variantId: 'haldirams-bhujia-v1', qty: 1 },
+      { productId: 'chai-biscuits', variantId: 'chai-biscuits-v1', qty: 1 },
+      { productId: 'roasted-makhana', variantId: 'roasted-makhana-v1', qty: 1 },
+      { productId: 'filter-coffee', variantId: 'filter-coffee-v1', qty: 1 },
+    ],
+  },
+]
